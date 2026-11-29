@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "date": "22 Oct 2026",
+    "category": "TECH",
+    "title": "Mock Trading",
+    "circular_no": "597",
+    "link": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/october/circular-597-2026.pdf?sfvrsn=a1ea3ab2_1"
+  },
+  {
+    "date": "22 Oct 2026",
+    "category": "MCXCCL",
+    "title": "Revised List of Approved Banks",
+    "circular_no": "596",
+    "link": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/october/circular-596-2026.pdf?sfvrsn=9a640e1f_1"
+  },
+  {
+    "date": "22 Oct 2026",
+    "category": "Membership and Compliance",
+    "title": "Half-Yearly Submission of details of Associate/Subsidiary Entities",
+    "circular_no": "595",
+    "link": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/october/circular-595-2026.pdf?sfvrsn=eda87edb_1"
+  }
+]

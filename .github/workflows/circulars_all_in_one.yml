@@ -34,8 +34,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-      pages: write
-      id-token: write
 
     steps:
       - name: Checkout repository
@@ -50,7 +48,7 @@ jobs:
           cache: 'pip'
 
       - name: Install dependencies
-        run: pip install httpx requests beautifulsoup4
+        run: pip install -r requirements.txt
 
       - name: Determine targeted exchanges
         id: flags
@@ -63,36 +61,42 @@ jobs:
         if: steps.flags.outputs.exchanges == 'all' || steps.flags.outputs.exchanges == 'nse'
         run: python scrapers/run_nse.py
         timeout-minutes: 10
+        continue-on-error: true
 
       # BSE
       - name: Scrape BSE
         if: steps.flags.outputs.exchanges == 'all' || steps.flags.outputs.exchanges == 'bse'
         run: python scrapers/run_bse.py
         timeout-minutes: 15
+        continue-on-error: true
 
       # MCX
       - name: Scrape MCX
         if: steps.flags.outputs.exchanges == 'all' || steps.flags.outputs.exchanges == 'mcx'
         run: python scrapers/run_mcx.py
         timeout-minutes: 10
+        continue-on-error: true
 
       # SEBI
       - name: Scrape SEBI
         if: steps.flags.outputs.exchanges == 'all' || steps.flags.outputs.exchanges == 'sebi'
         run: python scrapers/run_sebi.py
         timeout-minutes: 10
+        continue-on-error: true
 
       # MSEI
       - name: Scrape MSEI
         if: steps.flags.outputs.exchanges == 'all' || steps.flags.outputs.exchanges == 'msei'
         run: python scrapers/run_msei.py
         timeout-minutes: 10
+        continue-on-error: true
 
       # Rebuild search index & RSS feeds
       - name: Rebuild search index & RSS
         run: python scripts/build_index.py
 
       # Single commit & push for all changes
+      # Pushing to main automatically triggers static.yml to deploy to GitHub Pages
       - name: Commit data and index changes
         run: |
           git config user.email "circulars-bot@github-actions"
@@ -105,17 +109,3 @@ jobs:
             git pull --rebase --autostash origin main || git rebase --skip || true
             git push || (git pull --rebase origin main && git push)
           fi
-
-      # Directly deploy updated pages to GitHub Pages
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: 'docs'
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v5
-

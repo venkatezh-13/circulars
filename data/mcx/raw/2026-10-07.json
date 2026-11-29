@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "date": "07 Oct 2026",
+    "category": "TECH",
+    "title": "Mock Trading",
+    "circular_no": "567",
+    "link": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/october/circular-567-2026.pdf?sfvrsn=4af71cb7_2"
+  },
+  {
+    "date": "07 Oct 2026",
+    "category": "Others",
+    "title": "Annual Rebalancing of MCX iCOMDEX® Indices for the Year 2027 – Announcement of Weights",
+    "circular_no": "566",
+    "link": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/october/circular-566-2026.pdf?sfvrsn=bb0600fe_1"
+  },
+  {
+    "date": "07 Oct 2026",
+    "category": "Membership and Compliance",
+    "title": "Application for Surrender of Membership",
+    "circular_no": "565",
+    "link": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/october/circular-565-2026.pdf?sfvrsn=9a61ad6a_1"
+  },
+  {
+    "date": "07 Oct 2026",
+    "category": "General",
+    "title": "Liquidity Enhancement Scheme (LES) for MCX Electricity Futures (Monthly Base Load) Contract",
+    "circular_no": "564",
+    "link": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/october/mcxpmt5642026-les---electricity-futures.pdf?sfvrsn=d1d7e8_1"
+  }
+]

@@ -5,16 +5,8 @@
     <link>https://venkatezh-13.github.io/circulars</link>
     <description>SEBI circulars — last 7 days</description>
     <language>en-in</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:08:40 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:20:02 +0000</lastBuildDate>
     <atom:link href="https://venkatezh-13.github.io/circulars/rss/sebi.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)</title>
-      <link>https://www.sebi.gov.in/legal/circulars/nov-2026/fpi-participation-in-exchange-traded-commodity-derivatives-etcds-_105989.html</link>
-      <guid isPermaLink="false">https://www.sebi.gov.in/legal/circulars/nov-2026/fpi-participation-in-exchange-traded-commodity-derivatives-etcds-_105989.html</guid>
-      <description>[SEBI] 5989 — FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)</description>
-      <category>Circular</category>
-      <pubDate>Fri, 27 Nov 2026 07:30:00 +0530</pubDate>
-    </item>
     <item>
       <title>Half-yearly review of -Significant Indices- under SEBI (Index Providers) Regulations, 2024</title>
       <link>https://www.sebi.gov.in/legal/circulars/nov-2026/half-yearly-review-of-significant-indices-under-sebi-index-providers-regulations-2024_105853.html</link>
@@ -30,6 +22,14 @@
       <description>[SEBI] 5839 — Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies</description>
       <category>Circular</category>
       <pubDate>Wed, 25 Nov 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)</title>
+      <link>https://www.sebi.gov.in/legal/circulars/nov-2026/fpi-participation-in-exchange-traded-commodity-derivatives-etcds-_105989.html</link>
+      <guid isPermaLink="false">https://www.sebi.gov.in/legal/circulars/nov-2026/fpi-participation-in-exchange-traded-commodity-derivatives-etcds-_105989.html</guid>
+      <description>[SEBI] 5989 — FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)</description>
+      <category>Circular</category>
+      <pubDate>Fri, 27 Nov 2026 07:30:00 +0530</pubDate>
     </item>
   </channel>
 </rss>

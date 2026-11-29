@@ -2,13 +2,20 @@
 MCX Circulars Scraper - Production Ready
 ==========================================
 Install:
-    pip install httpx
+    pip install curl_cffi httpx
 
 Usage:
     python mcx_circulars.py
 """
 
 import httpx
+try:
+    from curl_cffi import requests as cffi_requests
+    HAS_CURL_CFFI = True
+except ImportError:
+    cffi_requests = None
+    HAS_CURL_CFFI = False
+
 import json
 import re
 import time
@@ -49,8 +56,8 @@ OFF_PEAK_ONLY    = False    # set True to only run between 00:00–07:00 IST
 # ── User-Agent pool ───────────────────────────────────────────────────────────
 
 USER_AGENTS = [
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36",
-    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
 ]
 
 
@@ -83,11 +90,10 @@ def make_headers() -> dict:
         "User-Agent":          ua,
         "Accept":              "application/json, text/javascript, */*; q=0.01",
         "Accept-Language":     "en-US,en;q=0.9",
-        "Accept-Encoding":     "gzip, deflate, br",
         "Referer":             HOME_URL,
         "X-Requested-With":    "XMLHttpRequest",
         "Connection":          "keep-alive",
-        "sec-ch-ua":           '"Google Chrome";v="123", "Not:A-Brand";v="8", "Chromium";v="123"',
+        "sec-ch-ua":           '"Google Chrome";v="124", "Not:A-Brand";v="8", "Chromium";v="124"',
         "sec-ch-ua-mobile":    "?0",
         "sec-ch-ua-platform":  '"Windows"',
         "sec-fetch-dest":      "empty",
@@ -105,8 +111,7 @@ def random_delay():
 
 def is_off_peak() -> bool:
     """Check if current IST time is between 00:00 and 07:00."""
-    ist_minutes = (datetime.utcnow().hour * 60 + datetime.utcnow().minute + 330) % (24 * 60)
-    ist_hour = ist_minutes // 60
+    ist_hour = (datetime.utcnow().hour + 5) % 24   # UTC+5:30 approx
     return 0 <= ist_hour < 7
 
 
@@ -133,17 +138,16 @@ def save_cache(from_date: date, to_date: date, circular_type: str, data: list):
 
 # ── Session warm-up ───────────────────────────────────────────────────────────
 
-def warm_session(client: httpx.Client):
+def warm_session(client):
     """Visit home page and circulars page to get cookies."""
     try:
         doc_headers = {
             "User-Agent": random.choice(USER_AGENTS),
             "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
             "Accept-Language": "en-US,en;q=0.9",
-            "Accept-Encoding": "gzip, deflate, br",
             "Connection": "keep-alive",
             "Upgrade-Insecure-Requests": "1",
-            "sec-ch-ua": '"Google Chrome";v="123", "Not:A-Brand";v="8", "Chromium";v="123"',
+            "sec-ch-ua": '"Google Chrome";v="124", "Not:A-Brand";v="8", "Chromium";v="124"',
             "sec-ch-ua-mobile": "?0",
             "sec-ch-ua-platform": '"Windows"',
             "sec-fetch-dest": "document",
@@ -163,7 +167,7 @@ def warm_session(client: httpx.Client):
 # ── Core fetch with retry ─────────────────────────────────────────────────────
 
 def fetch_page(
-    client: httpx.Client,
+    client,
     from_str: str,
     to_str: str,
     page: int = 1,
@@ -202,18 +206,12 @@ def fetch_page(
             log.info(f"  Fetched {len(items)} items on page {page}/{total_pages} (attempt {attempt})")
             return items, int(total_pages or 1)
 
-        except ValueError as e:
+        except (ValueError, Exception) as e:
             last_error = e
             log.warning(f"  Attempt {attempt}/{MAX_RETRIES} failed: {e}")
             if "403" in str(e) and attempt < MAX_RETRIES:
                 log.info("  Re-warming session after 403...")
                 warm_session(client)
-            if attempt < MAX_RETRIES:
-                time.sleep(RETRY_DELAY * attempt)
-
-        except (httpx.TimeoutException, httpx.NetworkError) as e:
-            last_error = e
-            log.warning(f"  Network error attempt {attempt}/{MAX_RETRIES}: {e}")
             if attempt < MAX_RETRIES:
                 time.sleep(RETRY_DELAY * attempt)
 
@@ -246,7 +244,12 @@ def scrape_mcx_circulars(
     log.info(f"Fetching MCX circulars: {from_date} -> {to_date} | type={circular_type}")
 
     all_circulars = []
-    with httpx.Client(follow_redirects=True, timeout=30) as client:
+    if HAS_CURL_CFFI:
+        client_ctx = cffi_requests.Session(impersonate="chrome124")
+    else:
+        client_ctx = httpx.Client(follow_redirects=True, timeout=30)
+
+    with client_ctx as client:
         warm_session(client)
         page = 1
         seen_refs = set()
@@ -303,12 +306,6 @@ def scrape_multiple_dates(
 ) -> list[MCXCircular]:
     """
     Fetch circulars for multiple date ranges with rate limiting.
-    Example:
-        results = scrape_multiple_dates([
-            (date(2026, 3, 1),  date(2026, 3, 7)),
-            (date(2026, 3, 8),  date(2026, 3, 14)),
-            (date(2026, 3, 15), date(2026, 3, 18)),
-        ])
     """
     all_circulars = []
     for i, (from_d, to_d) in enumerate(date_ranges):

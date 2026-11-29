@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "date": "25 Nov 2026",
+    "category": "DDR",
+    "title": "Due Date Rates",
+    "circular_no": "662",
+    "link": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-662-2026.pdf?sfvrsn=3c825936_1"
+  },
+  {
+    "date": "25 Nov 2026",
+    "category": "TECH",
+    "title": "Introduction of Separate Product IDs and Product Name for Call and Put Options",
+    "circular_no": "664",
+    "link": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-664_2026.pdf?sfvrsn=d5e11e7d_1"
+  },
+  {
+    "date": "25 Nov 2026",
+    "category": "Others",
+    "title": "Compliance with the guidelines on ‘Safer participation of Retail investors in Algorithmic trading’ issued by SEBI and Exchanges – Tech-savvy Retail Investors",
+    "circular_no": "663",
+    "link": "https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-663-2026.pdf?sfvrsn=bb43cd7d_1"
+  }
+]
