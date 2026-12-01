@@ -1,1 +1,46 @@
-[]
+[
+  {
+    "exchange": "MSEI",
+    "circular_no": "20184",
+    "date": "01-Dec-2026",
+    "date_iso": "2026-12-01",
+    "title": "Continuation of trading in Securities in BZ Category",
+    "subject": "Continuation of trading in Securities in BZ Category",
+    "category": "Capital Market",
+    "department": "Listing",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20184.pdf"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20183",
+    "date": "01-Dec-2026",
+    "date_iso": "2026-12-01",
+    "title": "Discontinuation of weekly trading in Securities – Nagarjuna Fertilizers and Chemicals Limited (NAGAFERT)",
+    "subject": "Discontinuation of weekly trading in Securities – Nagarjuna Fertilizers and Chemicals Limited (NAGAFERT)",
+    "category": "Capital Market",
+    "department": "Listing",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20183.pdf"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20182",
+    "date": "01-Dec-2026",
+    "date_iso": "2026-12-01",
+    "title": "Face Value Split – Kapston Services Limited (KAPSTON)",
+    "subject": "Face Value Split – Kapston Services Limited (KAPSTON)",
+    "category": "Capital Market",
+    "department": "Listing",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20182.pdf"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20181",
+    "date": "01-Dec-2026",
+    "date_iso": "2026-12-01",
+    "title": "Order in respect of Mr. Anil Gurjar in the matter of Unregistered Investment Adviser -  Insight Research.",
+    "subject": "Order in respect of Mr. Anil Gurjar in the matter of Unregistered Investment Adviser -  Insight Research.",
+    "category": "All",
+    "department": "Investigation",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20181.pdf"
+  }
+]
