@@ -42,5 +42,38 @@
     "category": "All",
     "department": "Investigation",
     "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20181.pdf"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20187",
+    "date": "01-Dec-2026",
+    "date_iso": "2026-12-01",
+    "title": "Applicability of Enhanced Surveillance Measure (ESM)",
+    "subject": "Applicability of Enhanced Surveillance Measure (ESM)",
+    "category": "Capital Market",
+    "department": "Surveillance",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20187.7z"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20186",
+    "date": "01-Dec-2026",
+    "date_iso": "2026-12-01",
+    "title": "Applicability of Short Term Additional Surveillance Measure (ST-ASM)",
+    "subject": "Applicability of Short Term Additional Surveillance Measure (ST-ASM)",
+    "category": "Capital Market",
+    "department": "Surveillance",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20186.7z"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20185",
+    "date": "01-Dec-2026",
+    "date_iso": "2026-12-01",
+    "title": "Applicability of Additional Surveillance Measure (ASM)",
+    "subject": "Applicability of Additional Surveillance Measure (ASM)",
+    "category": "Capital Market",
+    "department": "Surveillance",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20185.7z"
   }
 ]
