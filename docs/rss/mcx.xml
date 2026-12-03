@@ -5,7 +5,7 @@
     <link>https://venkatezh-13.github.io/circulars</link>
     <description>MCX circulars — last 7 days</description>
     <language>en-in</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:56:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:43:50 +0000</lastBuildDate>
     <atom:link href="https://venkatezh-13.github.io/circulars/rss/mcx.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Revision in Processing fees for Issuance of Status Report</title>
@@ -38,6 +38,38 @@
       <description>[MCX] 682 — FPI Participation in Exchange Traded Commodity Derivatives</description>
       <category>MCXCCL</category>
       <pubDate>Tue, 01 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Introduction of Separate Product IDs and Product Name for Call and Put Options</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-688-2026.pdf?sfvrsn=90269148_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-688-2026.pdf?sfvrsn=90269148_1</guid>
+      <description>[MCX] 688 — Introduction of Separate Product IDs and Product Name for Call and Put Options</description>
+      <category>TECH</category>
+      <pubDate>Wed, 02 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Empanelment as Algo Provider - Neutrino Trading Private Limited</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/mcxctcl6872026_empanelment-as-algo-provider---neutrino-trading-private-limited.pdf?sfvrsn=82e3133b_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/mcxctcl6872026_empanelment-as-algo-provider---neutrino-trading-private-limited.pdf?sfvrsn=82e3133b_1</guid>
+      <description>[MCX] 687 — Empanelment as Algo Provider - Neutrino Trading Private Limited</description>
+      <category>CTCL</category>
+      <pubDate>Wed, 02 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Empanelment as Algo Provider - Future Unchained LLP</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/mcxctcl6862026_empanelment-as-algo-provider---future-unchained-llp.pdf?sfvrsn=90cd5818_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/mcxctcl6862026_empanelment-as-algo-provider---future-unchained-llp.pdf?sfvrsn=90cd5818_1</guid>
+      <description>[MCX] 686 — Empanelment as Algo Provider - Future Unchained LLP</description>
+      <category>CTCL</category>
+      <pubDate>Wed, 02 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Mock Trading</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-685-2026abc204e1-7ec2-4922-98f6-0fa3cf44d485.pdf?sfvrsn=fb4b0867_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-685-2026abc204e1-7ec2-4922-98f6-0fa3cf44d485.pdf?sfvrsn=fb4b0867_1</guid>
+      <description>[MCX] 685 — Mock Trading</description>
+      <category>TECH</category>
+      <pubDate>Wed, 02 Dec 2026 07:30:00 +0530</pubDate>
     </item>
     <item>
       <title>Due Date Rate</title>
@@ -166,30 +198,6 @@
       <description>[MCX] 666 — Submission of Action taken report (ATR) for observations reported during inspection of Authorised Persons</description>
       <category>Membership and Compliance</category>
       <pubDate>Thu, 26 Nov 2026 07:30:00 +0530</pubDate>
-    </item>
-    <item>
-      <title>Due Date Rates</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-662-2026.pdf?sfvrsn=3c825936_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-662-2026.pdf?sfvrsn=3c825936_1</guid>
-      <description>[MCX] 662 — Due Date Rates</description>
-      <category>DDR</category>
-      <pubDate>Wed, 25 Nov 2026 07:30:00 +0530</pubDate>
-    </item>
-    <item>
-      <title>Introduction of Separate Product IDs and Product Name for Call and Put Options</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-664_2026.pdf?sfvrsn=d5e11e7d_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-664_2026.pdf?sfvrsn=d5e11e7d_1</guid>
-      <description>[MCX] 664 — Introduction of Separate Product IDs and Product Name for Call and Put Options</description>
-      <category>TECH</category>
-      <pubDate>Wed, 25 Nov 2026 07:30:00 +0530</pubDate>
-    </item>
-    <item>
-      <title>Compliance with the guidelines on ‘Safer participation of Retail investors in Algorithmic trading’ issued by SEBI and Exchanges – Tech-savvy Retail Investors</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-663-2026.pdf?sfvrsn=bb43cd7d_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-663-2026.pdf?sfvrsn=bb43cd7d_1</guid>
-      <description>[MCX] 663 — Compliance with the guidelines on ‘Safer participation of Retail investors in Algorithmic trading’ issued by SEBI and Exchanges – Tech-savvy Retail Investors</description>
-      <category>Others</category>
-      <pubDate>Wed, 25 Nov 2026 07:30:00 +0530</pubDate>
     </item>
   </channel>
 </rss>
