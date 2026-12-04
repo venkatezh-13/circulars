@@ -5,7 +5,7 @@
     <link>https://venkatezh-13.github.io/circulars</link>
     <description>MCX circulars — last 7 days</description>
     <language>en-in</language>
-    <lastBuildDate>Thu, 03 Dec 2026 15:43:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:47:03 +0000</lastBuildDate>
     <atom:link href="https://venkatezh-13.github.io/circulars/rss/mcx.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Revision in Processing fees for Issuance of Status Report</title>
@@ -38,6 +38,14 @@
       <description>[MCX] 682 — FPI Participation in Exchange Traded Commodity Derivatives</description>
       <category>MCXCCL</category>
       <pubDate>Tue, 01 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Alternate Risk Management Framework Applicable in case of Near Zero and Negative Prices</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-689-2026.pdf?sfvrsn=28d6caad_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-689-2026.pdf?sfvrsn=28d6caad_1</guid>
+      <description>[MCX] 689 — Alternate Risk Management Framework Applicable in case of Near Zero and Negative Prices</description>
+      <category>MCXCCL</category>
+      <pubDate>Thu, 03 Dec 2026 07:30:00 +0530</pubDate>
     </item>
     <item>
       <title>Introduction of Separate Product IDs and Product Name for Call and Put Options</title>
@@ -128,6 +136,14 @@
       <pubDate>Mon, 30 Nov 2026 07:30:00 +0530</pubDate>
     </item>
     <item>
+      <title>Introduction of Separate Product IDs and Product Name for Call and Put Options</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-690-2026.pdf?sfvrsn=a8226bd2_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-690-2026.pdf?sfvrsn=a8226bd2_1</guid>
+      <description>[MCX] 690 — Introduction of Separate Product IDs and Product Name for Call and Put Options</description>
+      <category>TECH</category>
+      <pubDate>Fri, 04 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
       <title>Change in address of Mumbai Investor Service Centre (ISC)</title>
       <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular---672---2026.pdf?sfvrsn=d1b4e00c_1</link>
       <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular---672---2026.pdf?sfvrsn=d1b4e00c_1</guid>
@@ -174,30 +190,6 @@
       <description>[MCX] 668 — Order Based Surveillance Measure</description>
       <category>T&amp;S</category>
       <pubDate>Fri, 27 Nov 2026 07:30:00 +0530</pubDate>
-    </item>
-    <item>
-      <title>Simplification of client on-boarding and rationalization of risk management framework at KYC Registration Agencies</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-665-2026.pdf?sfvrsn=1bbbee90_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-665-2026.pdf?sfvrsn=1bbbee90_1</guid>
-      <description>[MCX] 665 — Simplification of client on-boarding and rationalization of risk management framework at KYC Registration Agencies</description>
-      <category>Membership and Compliance</category>
-      <pubDate>Thu, 26 Nov 2026 07:30:00 +0530</pubDate>
-    </item>
-    <item>
-      <title>Product Movement Between Partition</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circulars-667-2026.pdf?sfvrsn=e6ce4ab6_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circulars-667-2026.pdf?sfvrsn=e6ce4ab6_1</guid>
-      <description>[MCX] 667 — Product Movement Between Partition</description>
-      <category>TECH</category>
-      <pubDate>Thu, 26 Nov 2026 07:30:00 +0530</pubDate>
-    </item>
-    <item>
-      <title>Submission of Action taken report (ATR) for observations reported during inspection of Authorised Persons</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-666-2026.pdf?sfvrsn=64be5a2c_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-666-2026.pdf?sfvrsn=64be5a2c_1</guid>
-      <description>[MCX] 666 — Submission of Action taken report (ATR) for observations reported during inspection of Authorised Persons</description>
-      <category>Membership and Compliance</category>
-      <pubDate>Thu, 26 Nov 2026 07:30:00 +0530</pubDate>
     </item>
   </channel>
 </rss>
