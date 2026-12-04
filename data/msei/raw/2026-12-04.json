@@ -20,5 +20,82 @@
     "category": "Capital Market",
     "department": "Listing",
     "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20208.pdf"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20216",
+    "date": "04-Dec-2026",
+    "date_iso": "2026-12-04",
+    "title": "Graded Surveillance Measure (GSM) - Updated list of companies",
+    "subject": "Graded Surveillance Measure (GSM) - Updated list of companies",
+    "category": "Capital Market",
+    "department": "Surveillance",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20216.7z"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20215",
+    "date": "04-Dec-2026",
+    "date_iso": "2026-12-04",
+    "title": "Daily Price Range Changes from December 07, 2026",
+    "subject": "Daily Price Range Changes from December 07, 2026",
+    "category": "Capital Market",
+    "department": "Surveillance",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20215.7z"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20214",
+    "date": "04-Dec-2026",
+    "date_iso": "2026-12-04",
+    "title": "List of securities under Stage II of Graded Surveillance Measure",
+    "subject": "List of securities under Stage II of Graded Surveillance Measure",
+    "category": "Capital Market",
+    "department": "Surveillance",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20214.pdf"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20213",
+    "date": "04-Dec-2026",
+    "date_iso": "2026-12-04",
+    "title": "List of securities under Stage I of Graded Surveillance Measure",
+    "subject": "List of securities under Stage I of Graded Surveillance Measure",
+    "category": "Capital Market",
+    "department": "Surveillance",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20213.pdf"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20212",
+    "date": "04-Dec-2026",
+    "date_iso": "2026-12-04",
+    "title": "Applicability of Enhanced Surveillance Measure (ESM)",
+    "subject": "Applicability of Enhanced Surveillance Measure (ESM)",
+    "category": "Capital Market",
+    "department": "Surveillance",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20212.7z"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20211",
+    "date": "04-Dec-2026",
+    "date_iso": "2026-12-04",
+    "title": "Applicability of Short Term Additional Surveillance Measure (ST-ASM)",
+    "subject": "Applicability of Short Term Additional Surveillance Measure (ST-ASM)",
+    "category": "Capital Market",
+    "department": "Surveillance",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20211.7z"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20210",
+    "date": "04-Dec-2026",
+    "date_iso": "2026-12-04",
+    "title": "Applicability of Additional Surveillance Measure (ASM)",
+    "subject": "Applicability of Additional Surveillance Measure (ASM)",
+    "category": "Capital Market",
+    "department": "Surveillance",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20210.7z"
   }
 ]
