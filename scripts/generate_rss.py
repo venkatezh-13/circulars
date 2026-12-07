@@ -17,9 +17,11 @@ RSS readers accumulate history on their end.
 
 import json
 import os
-from datetime import date, datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from xml.etree.ElementTree import Element, SubElement, tostring
 from xml.dom import minidom
+
+IST           = timezone(timedelta(hours=5, minutes=30))
 
 REPO_ROOT     = os.path.join(os.path.dirname(__file__), "..")
 SEARCH_INDEX  = os.path.join(REPO_ROOT, "docs", "search_index.json")
@@ -40,7 +42,7 @@ def build_feed(title: str, feed_url: str, description: str, items: list) -> str:
     SubElement(channel, "link").text        = BASE_URL
     SubElement(channel, "description").text = description
     SubElement(channel, "language").text    = "en-in"
-    SubElement(channel, "lastBuildDate").text = datetime.utcnow().strftime(
+    SubElement(channel, "lastBuildDate").text = datetime.now(timezone.utc).strftime(
         "%a, %d %b %Y %H:%M:%S +0000"
     )
 
@@ -92,7 +94,7 @@ def generate_rss():
     with open(SEARCH_INDEX, encoding="utf-8") as f:
         all_items = json.load(f)
 
-    cutoff = (date.today() - timedelta(days=WINDOW_DAYS)).isoformat()  # "2026-03-15"
+    cutoff = (datetime.now(IST).date() - timedelta(days=WINDOW_DAYS)).isoformat()  # "2026-03-15"
     recent_items = [i for i in all_items if i.get("date_iso", "") >= cutoff]
 
     if not recent_items:

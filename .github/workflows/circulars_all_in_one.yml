@@ -22,18 +22,19 @@ on:
         required: false
         default: 'all'
         type: choice
-        options: [all, nse, bse, mcx, sebi]
-
-# Only allow one run at a time per ref — prevents concurrent git push conflicts
-concurrency:
-  group: circulars-${{ github.ref }}
-  cancel-in-progress: false
+        options: [all, nse, bse, mcx, sebi, msei]
 
 jobs:
   poll-and-index:
+    # Only allow one poll/push at a time per ref — prevents concurrent git push conflicts
+    concurrency:
+      group: circulars-${{ github.ref }}
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    outputs:
+      pushed: ${{ steps.commit.outputs.pushed }}
 
     steps:
       - name: Checkout repository
@@ -96,16 +97,49 @@ jobs:
         run: python scripts/build_index.py
 
       # Single commit & push for all changes
-      # Pushing to main automatically triggers static.yml to deploy to GitHub Pages
+      # Note: GITHUB_TOKEN pushes do not trigger static.yml, so the deploy job below updates Pages.
       - name: Commit data and index changes
+        id: commit
         run: |
           git config user.email "circulars-bot@github-actions"
           git config user.name  "Circulars Bot"
           git add data/ docs/search_index.json docs/status.json docs/rss/ || true
           if git diff --staged --quiet; then
             echo "No new data or index changes."
+            echo "pushed=false" >> $GITHUB_OUTPUT
           else
             git commit -m "poll & index: circulars $(date -u +'%Y-%m-%d %H:%M UTC')"
             git pull --rebase --autostash origin main || git rebase --skip || true
             git push || (git pull --rebase origin main && git push)
+            echo "pushed=true" >> $GITHUB_OUTPUT
           fi
+
+  # Deploy updated site & index to GitHub Pages (shares concurrency group with static.yml)
+  deploy:
+    needs: poll-and-index
+    if: needs.poll-and-index.outputs.pushed == 'true' || github.event_name == 'workflow_dispatch'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: "pages"
+      cancel-in-progress: false
+    permissions:
+      pages: write
+      id-token: write
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

@@ -19,7 +19,7 @@ import glob
 import re
 import sys
 sys.path.insert(0, os.path.dirname(__file__))
-from datetime import datetime, date, timezone, timedelta
+from datetime import datetime, timezone, timedelta
 
 IST = timezone(timedelta(hours=5, minutes=30))
 from generate_rss import generate_rss
@@ -149,7 +149,7 @@ def main():
     # Deduplicate & format
     seen_keys = set()
     formatted_records = []
-    today_iso = date.today().isoformat()
+    today_iso = datetime.now(IST).date().isoformat()
 
     for r in all_sources:
         ex = r.get("exchange", "")
