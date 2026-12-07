@@ -1,1 +1,79 @@
-[]
+[
+  {
+    "exchange": "MSEI",
+    "circular_no": "20224",
+    "date": "07-Dec-2026",
+    "date_iso": "2026-12-07",
+    "title": "Co-location Master Circular",
+    "subject": "Co-location Master Circular",
+    "category": "All",
+    "department": "CTCL",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20224.zip"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20223",
+    "date": "07-Dec-2026",
+    "date_iso": "2026-12-07",
+    "title": "List of Securities moving out of Graded Surveillance Measure (GSM) - Update",
+    "subject": "List of Securities moving out of Graded Surveillance Measure (GSM) - Update",
+    "category": "Capital Market",
+    "department": "Surveillance",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20223.pdf"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20222",
+    "date": "07-Dec-2026",
+    "date_iso": "2026-12-07",
+    "title": "Trade to Trade Settlement",
+    "subject": "Trade to Trade Settlement",
+    "category": "Capital Market",
+    "department": "Surveillance",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20222.zip"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20221",
+    "date": "07-Dec-2026",
+    "date_iso": "2026-12-07",
+    "title": "Measure in respect of companies with high Promoter as well as non- Promoter ‘Encumbrance’ as per Reg. 28(3) of SEBI (SAST) Regulation 2011",
+    "subject": "Measure in respect of companies with high Promoter as well as non- Promoter ‘Encumbrance’ as per Reg. 28(3) of SEBI (SAST) Regulation 2011",
+    "category": "Capital Market",
+    "department": "Surveillance",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20221.zip"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20220",
+    "date": "07-Dec-2026",
+    "date_iso": "2026-12-07",
+    "title": "Applicability of Enhanced Surveillance Measure (ESM)",
+    "subject": "Applicability of Enhanced Surveillance Measure (ESM)",
+    "category": "Capital Market",
+    "department": "Surveillance",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20220.zip"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20219",
+    "date": "07-Dec-2026",
+    "date_iso": "2026-12-07",
+    "title": "Applicability of Short Term Additional Surveillance Measure (ST-ASM)",
+    "subject": "Applicability of Short Term Additional Surveillance Measure (ST-ASM)",
+    "category": "Capital Market",
+    "department": "Surveillance",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20219.zip"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20218",
+    "date": "07-Dec-2026",
+    "date_iso": "2026-12-07",
+    "title": "Applicability of Additional Surveillance Measure (ASM)",
+    "subject": "Applicability of Additional Surveillance Measure (ASM)",
+    "category": "Capital Market",
+    "department": "Surveillance",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20218.zip"
+  }
+]

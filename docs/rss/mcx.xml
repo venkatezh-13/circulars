@@ -5,7 +5,7 @@
     <link>https://venkatezh-13.github.io/circulars</link>
     <description>MCX circulars — last 7 days</description>
     <language>en-in</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:49:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 20:34:39 +0000</lastBuildDate>
     <atom:link href="https://venkatezh-13.github.io/circulars/rss/mcx.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Revision in Processing fees for Issuance of Status Report</title>
@@ -80,62 +80,6 @@
       <pubDate>Wed, 02 Dec 2026 07:30:00 +0530</pubDate>
     </item>
     <item>
-      <title>Due Date Rate</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-680-2026.pdf?sfvrsn=a2f842_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-680-2026.pdf?sfvrsn=a2f842_1</guid>
-      <description>[MCX] 680 — Due Date Rate</description>
-      <category>MCXCCL</category>
-      <pubDate>Mon, 30 Nov 2026 07:30:00 +0530</pubDate>
-    </item>
-    <item>
-      <title>Imposition of Additional Margin on Gold and Silver</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-679-2026.pdf?sfvrsn=a1737002_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-679-2026.pdf?sfvrsn=a1737002_1</guid>
-      <description>[MCX] 679 — Imposition of Additional Margin on Gold and Silver</description>
-      <category>MCXCCL</category>
-      <pubDate>Mon, 30 Nov 2026 07:30:00 +0530</pubDate>
-    </item>
-    <item>
-      <title>Futures and Options Contracts Launch Calendar for the month of December 2026</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-678-2026.pdf?sfvrsn=8b7b199_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-678-2026.pdf?sfvrsn=8b7b199_1</guid>
-      <description>[MCX] 678 — Futures and Options Contracts Launch Calendar for the month of December 2026</description>
-      <category>T&amp;S</category>
-      <pubDate>Mon, 30 Nov 2026 07:30:00 +0530</pubDate>
-    </item>
-    <item>
-      <title>Commencement of Futures Trading in STEEL REBAR April 2027 contract</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-677-2026.pdf?sfvrsn=78a042bf_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-677-2026.pdf?sfvrsn=78a042bf_1</guid>
-      <description>[MCX] 677 — Commencement of Futures Trading in STEEL REBAR April 2027 contract</description>
-      <category>T&amp;S</category>
-      <pubDate>Mon, 30 Nov 2026 07:30:00 +0530</pubDate>
-    </item>
-    <item>
-      <title>Trading Interface - Test Environment</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/mcxctcl6762026-trading-interface---test-environment.pdf?sfvrsn=8fbe8e53_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/mcxctcl6762026-trading-interface---test-environment.pdf?sfvrsn=8fbe8e53_1</guid>
-      <description>[MCX] 676 — Trading Interface - Test Environment</description>
-      <category>CTCL</category>
-      <pubDate>Mon, 30 Nov 2026 07:30:00 +0530</pubDate>
-    </item>
-    <item>
-      <title>Due Date Rate</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-675-2026.pdf?sfvrsn=d72c2e7a_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-675-2026.pdf?sfvrsn=d72c2e7a_1</guid>
-      <description>[MCX] 675 — Due Date Rate</description>
-      <category>MCXCCL</category>
-      <pubDate>Mon, 30 Nov 2026 07:30:00 +0530</pubDate>
-    </item>
-    <item>
-      <title>Due Date Rate</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-674-2026.pdf?sfvrsn=86a7ed13_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/circular-674-2026.pdf?sfvrsn=86a7ed13_1</guid>
-      <description>[MCX] 674 — Due Date Rate</description>
-      <category>MCXCCL</category>
-      <pubDate>Mon, 30 Nov 2026 07:30:00 +0530</pubDate>
-    </item>
-    <item>
       <title>Introduction of Separate Product IDs and Product Name for Call and Put Options</title>
       <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-690-2026.pdf?sfvrsn=a8226bd2_1</link>
       <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-690-2026.pdf?sfvrsn=a8226bd2_1</guid>
@@ -150,6 +94,54 @@
       <description>[MCX] 691 — Mock Trading</description>
       <category>MCXCCL</category>
       <pubDate>Fri, 04 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Introduction of Separate Product IDs and Product Name for Call and Put Options</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/mcxtech6972026---introduction-of-separate-product-ids-and-product-name-for-call-and-put-options.pdf?sfvrsn=60b8dda_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/mcxtech6972026---introduction-of-separate-product-ids-and-product-name-for-call-and-put-options.pdf?sfvrsn=60b8dda_1</guid>
+      <description>[MCX] 697 — Introduction of Separate Product IDs and Product Name for Call and Put Options</description>
+      <category>TECH</category>
+      <pubDate>Mon, 07 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Review of minimum Volatility Scan Range (VSR)</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-696-2026.pdf?sfvrsn=ca8efa29_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-696-2026.pdf?sfvrsn=ca8efa29_1</guid>
+      <description>[MCX] 696 — Review of minimum Volatility Scan Range (VSR)</description>
+      <category>MCXCCL</category>
+      <pubDate>Mon, 07 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Guidelines in pursuance of amendment to SEBI KYC (Know Your client)Registration Agency (KRA) Regulations, 2011</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular---695---2026.pdf?sfvrsn=82d6c6c5_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular---695---2026.pdf?sfvrsn=82d6c6c5_1</guid>
+      <description>[MCX] 695 — Guidelines in pursuance of amendment to SEBI KYC (Know Your client)Registration Agency (KRA) Regulations, 2011</description>
+      <category>T&amp;S</category>
+      <pubDate>Mon, 07 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>FATF Public Statements - October 2026 Plenary</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circulars-694-2026.pdf?sfvrsn=f5dcb63_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circulars-694-2026.pdf?sfvrsn=f5dcb63_1</guid>
+      <description>[MCX] 694 — FATF Public Statements - October 2026 Plenary</description>
+      <category>Membership and Compliance</category>
+      <pubDate>Mon, 07 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>FPI Participation in Exchange Traded Commodity Derivatives</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/01_mcxfim6932026---fpi-participation-in-exchange-traded-commodity-derivativs-(etcds).pdf?sfvrsn=66416218_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/01_mcxfim6932026---fpi-participation-in-exchange-traded-commodity-derivativs-(etcds).pdf?sfvrsn=66416218_1</guid>
+      <description>[MCX] 693 — FPI Participation in Exchange Traded Commodity Derivatives</description>
+      <category>General</category>
+      <pubDate>Mon, 07 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Due Date Rate</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-692-2026.pdf?sfvrsn=81f6e190_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-692-2026.pdf?sfvrsn=81f6e190_1</guid>
+      <description>[MCX] 692 — Due Date Rate</description>
+      <category>MCXCCL</category>
+      <pubDate>Mon, 07 Dec 2026 07:30:00 +0530</pubDate>
     </item>
   </channel>
 </rss>
