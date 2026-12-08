@@ -5,40 +5,8 @@
     <link>https://venkatezh-13.github.io/circulars</link>
     <description>MCX circulars — last 7 days</description>
     <language>en-in</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:10:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:56:58 +0000</lastBuildDate>
     <atom:link href="https://venkatezh-13.github.io/circulars/rss/mcx.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>Revision in Processing fees for Issuance of Status Report</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-681-2026.pdf?sfvrsn=3282e372_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-681-2026.pdf?sfvrsn=3282e372_1</guid>
-      <description>[MCX] 681 — Revision in Processing fees for Issuance of Status Report</description>
-      <category>Membership and Compliance</category>
-      <pubDate>Tue, 01 Dec 2026 07:30:00 +0530</pubDate>
-    </item>
-    <item>
-      <title>Revision in Threshold Limits for Concentration Margin</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-684-2026.pdf?sfvrsn=5606c893_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-684-2026.pdf?sfvrsn=5606c893_1</guid>
-      <description>[MCX] 684 — Revision in Threshold Limits for Concentration Margin</description>
-      <category>MCXCCL</category>
-      <pubDate>Tue, 01 Dec 2026 07:30:00 +0530</pubDate>
-    </item>
-    <item>
-      <title>Product Movement Between Partition</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-683-2026.pdf?sfvrsn=2d68d9cc_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-683-2026.pdf?sfvrsn=2d68d9cc_1</guid>
-      <description>[MCX] 683 — Product Movement Between Partition</description>
-      <category>TECH</category>
-      <pubDate>Tue, 01 Dec 2026 07:30:00 +0530</pubDate>
-    </item>
-    <item>
-      <title>FPI Participation in Exchange Traded Commodity Derivatives</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-682-2026.pdf?sfvrsn=25733ee6_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-682-2026.pdf?sfvrsn=25733ee6_1</guid>
-      <description>[MCX] 682 — FPI Participation in Exchange Traded Commodity Derivatives</description>
-      <category>MCXCCL</category>
-      <pubDate>Tue, 01 Dec 2026 07:30:00 +0530</pubDate>
-    </item>
     <item>
       <title>Alternate Risk Management Framework Applicable in case of Near Zero and Negative Prices</title>
       <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-689-2026.pdf?sfvrsn=28d6caad_1</link>
@@ -142,6 +110,14 @@
       <description>[MCX] 692 — Due Date Rate</description>
       <category>MCXCCL</category>
       <pubDate>Mon, 07 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Application for Surrender of Membership</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-698-2026.pdf?sfvrsn=a8dd0998_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-698-2026.pdf?sfvrsn=a8dd0998_1</guid>
+      <description>[MCX] 698 — Application for Surrender of Membership</description>
+      <category>Membership and Compliance</category>
+      <pubDate>Tue, 08 Dec 2026 07:30:00 +0530</pubDate>
     </item>
   </channel>
 </rss>
