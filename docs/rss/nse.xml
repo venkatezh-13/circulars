@@ -5,7 +5,7 @@
     <link>https://venkatezh-13.github.io/circulars</link>
     <description>NSE circulars — last 7 days</description>
     <language>en-in</language>
-    <lastBuildDate>Mon, 07 Dec 2026 20:34:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:10:09 +0000</lastBuildDate>
     <atom:link href="https://venkatezh-13.github.io/circulars/rss/nse.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Implementation of Section 51A of UAPA, 1967: Security Council 1267(1999) ISIL  (Da'esh) and Al-Qaida Sanctions Committee amends its Sanctions List</title>
@@ -998,6 +998,22 @@
       <description>[NSE] NSE/CML/77746 — Change in ISIN - S.P. Apparels Limited (SPAL)</description>
       <category>Listing</category>
       <pubDate>Mon, 07 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Listing of Equity Shares of Swara Baby Products Limited (IPO)</title>
+      <link>https://nsearchives.nseindia.in/content/circulars/CML77818.pdf</link>
+      <guid isPermaLink="false">https://nsearchives.nseindia.in/content/circulars/CML77818.pdf</guid>
+      <description>[NSE] NSE/CML/77818 — Listing of Equity Shares of Swara Baby Products Limited (IPO)</description>
+      <category>Listing</category>
+      <pubDate>Tue, 08 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Listing of Equity Shares of Monomark Engineering (India) Limited (IPO)</title>
+      <link>https://nsearchives.nseindia.in/content/circulars/CML77817.pdf</link>
+      <guid isPermaLink="false">https://nsearchives.nseindia.in/content/circulars/CML77817.pdf</guid>
+      <description>[NSE] NSE/CML/77817 — Listing of Equity Shares of Monomark Engineering (India) Limited (IPO)</description>
+      <category>Listing</category>
+      <pubDate>Tue, 08 Dec 2026 07:30:00 +0530</pubDate>
     </item>
   </channel>
 </rss>
