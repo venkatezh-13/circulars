@@ -5,7 +5,7 @@
     <link>https://venkatezh-13.github.io/circulars</link>
     <description>SEBI circulars — last 7 days</description>
     <language>en-in</language>
-    <lastBuildDate>Tue, 08 Dec 2026 21:56:58 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:10:32 +0000</lastBuildDate>
     <atom:link href="https://venkatezh-13.github.io/circulars/rss/sebi.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Review of Framework related to exit offer in case of change in sponsor for REITs​</title>
@@ -30,6 +30,14 @@
       <description>[SEBI] 3903 — Additional measures to strengthen Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastructure Institutions (MIIs)</description>
       <category>Circular</category>
       <pubDate>Thu, 03 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission</title>
+      <link>https://www.sebi.gov.in/legal/circulars/dec-2026/extension-of-timelines-for-compliance-with-the-implementation-of-separate-business-unit-and-the-revised-half-yearly-report-submission_106154.html</link>
+      <guid isPermaLink="false">https://www.sebi.gov.in/legal/circulars/dec-2026/extension-of-timelines-for-compliance-with-the-implementation-of-separate-business-unit-and-the-revised-half-yearly-report-submission_106154.html</guid>
+      <description>[SEBI] 6154 — Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission</description>
+      <category>Circular</category>
+      <pubDate>Wed, 09 Dec 2026 07:30:00 +0530</pubDate>
     </item>
   </channel>
 </rss>
