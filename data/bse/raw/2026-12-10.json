@@ -1,1 +1,418 @@
-[]
+[
+  {
+    "notice_no": "20261210-9",
+    "subject": "Suspension of Trading in Debentures of Adani Transmission Step-Two Limited",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-9/20261210-9.pdf"
+  },
+  {
+    "notice_no": "20261210-8",
+    "subject": "Demat Auction 773",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-8/20261210-8.pdf"
+  },
+  {
+    "notice_no": "20261210-7",
+    "subject": "Part Redemption of Debentures of Keystone Realtors Limited",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-7/20261210-7.pdf"
+  },
+  {
+    "notice_no": "20261210-6",
+    "subject": "Suspension of Trading in Commercial Paper",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-6/20261210-6.pdf"
+  },
+  {
+    "notice_no": "20261210-52",
+    "subject": "Listing of Equity Shares of Integris Medtech Limited",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-52/20261210-52.pdf"
+  },
+  {
+    "notice_no": "20261210-51",
+    "subject": "Listing of Equity Shares of TMC TRANSFORMERS (INDIA) LIMITED",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-51/20261210-51.pdf"
+  },
+  {
+    "notice_no": "20261210-50",
+    "subject": "Change in Group of Equity Shares of Ashutosh Paper Mills Limited (Presently known as Tridev Infraestates Limited)",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-50/20261210-50.pdf"
+  },
+  {
+    "notice_no": "20261210-5",
+    "subject": "Suspension of Trading in T-bills/Government Securities",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-5/20261210-5.pdf"
+  },
+  {
+    "notice_no": "20261210-49",
+    "subject": "Enabling of SMART Switch Feature under DSP MUTUAL FUND - NFO on BSE StAR MF Platform",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-49/20261210-49.pdf"
+  },
+  {
+    "notice_no": "20261210-48",
+    "subject": "Availability of MIRAE ASSET CRISIL-IBX FINANCIAL SERVICES 3-6 MONTHS DEBT INDEX FUND for ongoing transactions on BSE StAR MF Platform",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-48/20261210-48.pdf"
+  },
+  {
+    "notice_no": "20261210-47",
+    "subject": "Listing of Equity Shares of Travelstack Tech Limited",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-47/20261210-47.pdf"
+  },
+  {
+    "notice_no": "20261210-46",
+    "subject": "Availability of INVESCO INDIA FINANCIAL SERVICES DEBT FUND for ongoing transactions on the BSE StAR MF Platform",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-46/20261210-46.pdf"
+  },
+  {
+    "notice_no": "20261210-45",
+    "subject": "Availability of CANARA ROBECO ARBITRAGE FUND for ongoing transactions on the BSE StAR MF Platform",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-45/20261210-45.pdf"
+  },
+  {
+    "notice_no": "20261210-44",
+    "subject": "Launch of New Fund Offer (NFO) with SIP facility of BARODA BNP PARIBAS MUTUAL FUND on BSE StAR MF Platform - Update",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-44/20261210-44.pdf"
+  },
+  {
+    "notice_no": "20261210-43",
+    "subject": "Applicability of Short-Term Additional Surveillance Measure (ST-ASM)",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-43/20261210-43.pdf"
+  },
+  {
+    "notice_no": "20261210-42",
+    "subject": "Enhanced Surveillance Measure (ESM)",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-42/20261210-42.pdf"
+  },
+  {
+    "notice_no": "20261210-41",
+    "subject": "Surveillance Measure for securities under IBC",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-41/20261210-41.pdf"
+  },
+  {
+    "notice_no": "20261210-40",
+    "subject": "Applicability of Long Term Additional Surveillance Measure (LT-ASM)",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-40/20261210-40.pdf"
+  },
+  {
+    "notice_no": "20261210-4",
+    "subject": "No Dealings in Partly Paid Equity Shares of ANIRIT VENTURES LIMITED (Scrip Code- 890231)",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-4/20261210-4.pdf"
+  },
+  {
+    "notice_no": "20261210-39",
+    "subject": "Measure in respect of companies with high Promoter as well as non- Promoter ‘Encumbrance’ as per Reg. 28(3) of SEBI (SAST) Regulation 2011.",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-39/20261210-39.pdf"
+  },
+  {
+    "notice_no": "20261210-38",
+    "subject": "CHANGES IN PRICE BAND",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-38/20261210-38.pdf"
+  },
+  {
+    "notice_no": "20261210-37",
+    "subject": "Listing of New Securities of Ironwood Education Ltd",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-37/20261210-37.pdf"
+  },
+  {
+    "notice_no": "20261210-36",
+    "subject": "Listing of Securities of Mihika Industries Ltd. Partly Paid-up Equity Shares (Rights Issue).",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-36/20261210-36.pdf"
+  },
+  {
+    "notice_no": "20261210-35",
+    "subject": "Listing of New Securities of Sampann Utpadan India Limited.",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-35/20261210-35.pdf"
+  },
+  {
+    "notice_no": "20261210-34",
+    "subject": "Temporary Suspension of existing subscription in certain schemes of Nippon India Mutual Fund on BSE StAR MF Platform",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-34/20261210-34.pdf"
+  },
+  {
+    "notice_no": "20261210-33",
+    "subject": "Change in group of Equity shares of India Infraspace Ltd (Scrip Code: 531343) ",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-33/20261210-33.pdf"
+  },
+  {
+    "notice_no": "20261210-32",
+    "subject": "Clarification Received from the Companies",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-32/20261210-32.pdf"
+  },
+  {
+    "notice_no": "20261210-31",
+    "subject": "Settlement Schedule Offer to Buy – Acquisition Window (Takeover) for TRIBHOVANDAS BHIMJI ZAVERI LIMITED",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-31/20261210-31.pdf"
+  },
+  {
+    "notice_no": "20261210-30",
+    "subject": "Listing of New Securities of L.T. ELEVATOR LIMITED.",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-30/20261210-30.pdf"
+  },
+  {
+    "notice_no": "20261210-3",
+    "subject": "Settlement Schedule Offer to Buy – Acquisition Window (Takeover) for OSCAR GLOBAL LIMITED",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-3/20261210-3.pdf"
+  },
+  {
+    "notice_no": "20261210-29",
+    "subject": "Listing of New Securities of Retaggio Industries Limited.",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-29/20261210-29.pdf"
+  },
+  {
+    "notice_no": "20261210-28",
+    "subject": "Admission of Member",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-28/20261210-28.pdf"
+  },
+  {
+    "notice_no": "20261210-27",
+    "subject": "Opening of Offer for Sale for Steel Authority of India Limited (Oversubscription Option)",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-27/20261210-27.pdf"
+  },
+  {
+    "notice_no": "20261210-26",
+    "subject": "Listing of New Securities of Gretex Corporate Services Limited.",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-26/20261210-26.pdf"
+  },
+  {
+    "notice_no": "20261210-25",
+    "subject": "Listing of further securities issued by the companies under ESOP / ESOS",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-25/20261210-25.pdf"
+  },
+  {
+    "notice_no": "20261210-24",
+    "subject": "Listing of New Securities of Super Crop Safe Ltd.",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-24/20261210-24.pdf"
+  },
+  {
+    "notice_no": "20261210-23",
+    "subject": "Listing of new Treasury Bills (T-Bills)\n",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-23/20261210-23.pdf"
+  },
+  {
+    "notice_no": "20261210-22",
+    "subject": "Listing of new securities of  Sky Gold And Diamonds Limited",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-22/20261210-22.pdf"
+  },
+  {
+    "notice_no": "20261210-21",
+    "subject": "Surrender of Trading Member in Currency derivative segment - Arham Wealth Management Pvt. Ltd.",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-21/20261210-21.pdf"
+  },
+  {
+    "notice_no": "20261210-20",
+    "subject": "Download of Penalty Report for modification of Client Codes of non-institutional trades (All Segments)",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-20/20261210-20.pdf"
+  },
+  {
+    "notice_no": "20261210-2",
+    "subject": "Financial Disincentive (Charges) for not uploading the\nTWS/ETI/BOLTPLUS Location information for the month November\n2026.",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-2/20261210-2.pdf"
+  },
+  {
+    "notice_no": "20261210-19",
+    "subject": "Listing of Equity Shares of TMC Transformers (India) Limited",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-19/20261210-19.pdf"
+  },
+  {
+    "notice_no": "20261210-18",
+    "subject": "Listing of Equity Shares of Integris Medtech Limited  \n",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-18/20261210-18.pdf"
+  },
+  {
+    "notice_no": "20261210-17",
+    "subject": "Change in the Group of Equity Shares of VISHWAS REFOILS & CONSUMER LIMITED",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-17/20261210-17.pdf"
+  },
+  {
+    "notice_no": "20261210-16",
+    "subject": "Listing of Equity Shares of Travelstack Tech Limited",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-16/20261210-16.pdf"
+  },
+  {
+    "notice_no": "20261210-15",
+    "subject": "Update Regarding debt securities of IndiGrid Infrastructure Trust",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-15/20261210-15.pdf"
+  },
+  {
+    "notice_no": "20261210-14",
+    "subject": "Listing of privately placed securities on the debt market segment of the Exchange",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-14/20261210-14.pdf"
+  },
+  {
+    "notice_no": "20261210-13",
+    "subject": "Part Redemption of Debentures of  Suruchi Properties Private limited",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-13/20261210-13.pdf"
+  },
+  {
+    "notice_no": "20261210-12",
+    "subject": "Group Change",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-12/20261210-12.pdf"
+  },
+  {
+    "notice_no": "20261210-11",
+    "subject": "Listing of New Securities of Caprihans India Ltd.\n",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-11/20261210-11.pdf"
+  },
+  {
+    "notice_no": "20261210-10",
+    "subject": "Part Redemption of Debentures and Bonds of Companies",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-10/20261210-10.pdf"
+  },
+  {
+    "notice_no": "20261210-1",
+    "subject": "Availability of INFINITY EQUITY LONG-SHORT FUND for ongoing transactions on BSE StAR MF Platform",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-1/20261210-1.pdf"
+  }
+]
