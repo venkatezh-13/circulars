@@ -5,24 +5,8 @@
     <link>https://venkatezh-13.github.io/circulars</link>
     <description>MCX circulars — last 7 days</description>
     <language>en-in</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:43:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:52:43 +0000</lastBuildDate>
     <atom:link href="https://venkatezh-13.github.io/circulars/rss/mcx.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>Tender - Pre Expiry Margin Schedule for the Month of January 2027</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-707-2026.pdf?sfvrsn=67943502_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-707-2026.pdf?sfvrsn=67943502_1</guid>
-      <description>[MCX] 707 — Tender - Pre Expiry Margin Schedule for the Month of January 2027</description>
-      <category>MCXCCL</category>
-      <pubDate>Tue, 15 Dec 2026 07:30:00 +0530</pubDate>
-    </item>
-    <item>
-      <title>Review of Margin Period of Risk (MPOR)</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-706-2026.pdf?sfvrsn=c116786_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-706-2026.pdf?sfvrsn=c116786_1</guid>
-      <description>[MCX] 706 — Review of Margin Period of Risk (MPOR)</description>
-      <category>MCXCCL</category>
-      <pubDate>Tue, 15 Dec 2026 07:30:00 +0530</pubDate>
-    </item>
     <item>
       <title>Product Movement Between Partition</title>
       <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-700-2026.pdf?sfvrsn=5ff1ea16_1</link>
@@ -80,12 +64,28 @@
       <pubDate>Fri, 11 Dec 2026 07:30:00 +0530</pubDate>
     </item>
     <item>
-      <title>Application for Surrender of Membership</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-698-2026.pdf?sfvrsn=a8dd0998_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-698-2026.pdf?sfvrsn=a8dd0998_1</guid>
-      <description>[MCX] 698 — Application for Surrender of Membership</description>
+      <title>Tender - Pre Expiry Margin Schedule for the Month of January 2027</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-707-2026.pdf?sfvrsn=67943502_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-707-2026.pdf?sfvrsn=67943502_1</guid>
+      <description>[MCX] 707 — Tender - Pre Expiry Margin Schedule for the Month of January 2027</description>
+      <category>MCXCCL</category>
+      <pubDate>Tue, 15 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Review of Margin Period of Risk (MPOR)</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-706-2026.pdf?sfvrsn=c116786_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-706-2026.pdf?sfvrsn=c116786_1</guid>
+      <description>[MCX] 706 — Review of Margin Period of Risk (MPOR)</description>
+      <category>MCXCCL</category>
+      <pubDate>Tue, 15 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>FATF Public Statements - October 2026 Plenary</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-708-2026.pdf?sfvrsn=bed80d5b_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-708-2026.pdf?sfvrsn=bed80d5b_1</guid>
+      <description>[MCX] 708 — FATF Public Statements - October 2026 Plenary</description>
       <category>Membership and Compliance</category>
-      <pubDate>Tue, 08 Dec 2026 07:30:00 +0530</pubDate>
+      <pubDate>Tue, 15 Dec 2026 07:30:00 +0530</pubDate>
     </item>
   </channel>
 </rss>

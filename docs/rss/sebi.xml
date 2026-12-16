@@ -5,7 +5,7 @@
     <link>https://venkatezh-13.github.io/circulars</link>
     <description>SEBI circulars — last 7 days</description>
     <language>en-in</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:43:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:52:43 +0000</lastBuildDate>
     <atom:link href="https://venkatezh-13.github.io/circulars/rss/sebi.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission</title>
@@ -22,6 +22,22 @@
       <description>[SEBI] 0000 — Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.</description>
       <category>Circular</category>
       <pubDate>Wed, 09 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Review of Periodic Reporting format for Credit Rating Agencies</title>
+      <link>https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html</link>
+      <guid isPermaLink="false">https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html</guid>
+      <description>[SEBI] 6293 — Review of Periodic Reporting format for Credit Rating Agencies</description>
+      <category>Circular</category>
+      <pubDate>Tue, 15 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs</title>
+      <link>https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html</link>
+      <guid isPermaLink="false">https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html</guid>
+      <description>[SEBI] 6292 — Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs</description>
+      <category>Circular</category>
+      <pubDate>Tue, 15 Dec 2026 07:30:00 +0530</pubDate>
     </item>
   </channel>
 </rss>
