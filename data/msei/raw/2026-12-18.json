@@ -20,5 +20,104 @@
     "category": "All",
     "department": "Investigation",
     "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20300.pdf"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20309",
+    "date": "18-Dec-2026",
+    "date_iso": "2026-12-18",
+    "title": "Applicability of Enhanced Surveillance Measure (ESM)",
+    "subject": "Applicability of Enhanced Surveillance Measure (ESM)",
+    "category": "Capital Market",
+    "department": "Surveillance",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20309.zip"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20308",
+    "date": "18-Dec-2026",
+    "date_iso": "2026-12-18",
+    "title": "Applicability of Short Term Additional Surveillance Measure (ST-ASM)",
+    "subject": "Applicability of Short Term Additional Surveillance Measure (ST-ASM)",
+    "category": "Capital Market",
+    "department": "Surveillance",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20308.zip"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20307",
+    "date": "18-Dec-2026",
+    "date_iso": "2026-12-18",
+    "title": "Applicability of Additional Surveillance Measure (ASM)",
+    "subject": "Applicability of Additional Surveillance Measure (ASM)",
+    "category": "Capital Market",
+    "department": "Surveillance",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20307.zip"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20306",
+    "date": "18-Dec-2026",
+    "date_iso": "2026-12-18",
+    "title": "Applicability of Additional Surveillance Measure under IBC",
+    "subject": "Applicability of Additional Surveillance Measure under IBC",
+    "category": "Capital Market",
+    "department": "Surveillance",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20306.zip"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20305",
+    "date": "18-Dec-2026",
+    "date_iso": "2026-12-18",
+    "title": "Face Value Split – Bosch Limited (BOSCHLTD)",
+    "subject": "Face Value Split – Bosch Limited (BOSCHLTD)",
+    "category": "Capital Market",
+    "department": "Listing",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20305.pdf"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20304",
+    "date": "18-Dec-2026",
+    "date_iso": "2026-12-18",
+    "title": "Reminder for Submission of Cyber Security & Cyber Resilience Audit Report for the period ending September 30, 2026",
+    "subject": "Reminder for Submission of Cyber Security & Cyber Resilience Audit Report for the period ending September 30, 2026",
+    "category": "All",
+    "department": "Inspection",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20304.pdf"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20303",
+    "date": "18-Dec-2026",
+    "date_iso": "2026-12-18",
+    "title": "_Mock Trading in Currency Derivatives Segment on Saturday,  December 19, 2026",
+    "subject": "_Mock Trading in Currency Derivatives Segment on Saturday,  December 19, 2026",
+    "category": "Currency Derivatives",
+    "department": "Trading",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20303.pdf"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20302",
+    "date": "18-Dec-2026",
+    "date_iso": "2026-12-18",
+    "title": "Mock Trading in Equity Derivatives Segment on Saturday, December 19, 2026",
+    "subject": "Mock Trading in Equity Derivatives Segment on Saturday, December 19, 2026",
+    "category": "Futures & Options",
+    "department": "Trading",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20302.pdf"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20301",
+    "date": "18-Dec-2026",
+    "date_iso": "2026-12-18",
+    "title": "Mock Trading in Capital Market Segment on Saturday, December 19, 2026",
+    "subject": "Mock Trading in Capital Market Segment on Saturday, December 19, 2026",
+    "category": "Futures & Options",
+    "department": "Trading",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20301.pdf"
   }
 ]

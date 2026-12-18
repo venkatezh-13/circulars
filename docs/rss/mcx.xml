@@ -5,31 +5,31 @@
     <link>https://venkatezh-13.github.io/circulars</link>
     <description>MCX circulars — last 7 days</description>
     <language>en-in</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:43:53 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:31:02 +0000</lastBuildDate>
     <atom:link href="https://venkatezh-13.github.io/circulars/rss/mcx.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Availability Trade API and Trade File in GZ format</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-705-2026.pdf?sfvrsn=38672623_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-705-2026.pdf?sfvrsn=38672623_1</guid>
-      <description>[MCX] 705 — Availability Trade API and Trade File in GZ format</description>
-      <category>MCXCCL</category>
-      <pubDate>Fri, 11 Dec 2026 07:30:00 +0530</pubDate>
+      <title>Reminder for Submission of Annual Returns for the Financial Year 2025-26</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-712-2026.pdf?sfvrsn=8568f1b8_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-712-2026.pdf?sfvrsn=8568f1b8_1</guid>
+      <description>[MCX] 712 — Reminder for Submission of Annual Returns for the Financial Year 2025-26</description>
+      <category>Membership and Compliance</category>
+      <pubDate>Thu, 17 Dec 2026 07:30:00 +0530</pubDate>
     </item>
     <item>
-      <title>Common violations observed by the Exchange during the inspection of Trading Members and Authorised Persons</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-704-2026.pdf?sfvrsn=80f05a35_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-704-2026.pdf?sfvrsn=80f05a35_1</guid>
-      <description>[MCX] 704 — Common violations observed by the Exchange during the inspection of Trading Members and Authorised Persons</description>
-      <category>Membership and Compliance</category>
-      <pubDate>Fri, 11 Dec 2026 07:30:00 +0530</pubDate>
+      <title>Guidelines in pursuance of amendment to SEBI KYC (Know Your client) Registration Agency (KRA) Regulations, 2011</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular---714---2026.pdf?sfvrsn=7bc7d055_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular---714---2026.pdf?sfvrsn=7bc7d055_1</guid>
+      <description>[MCX] 714 — Guidelines in pursuance of amendment to SEBI KYC (Know Your client) Registration Agency (KRA) Regulations, 2011</description>
+      <category>T&amp;S</category>
+      <pubDate>Thu, 17 Dec 2026 07:30:00 +0530</pubDate>
     </item>
     <item>
       <title>Mock Trading</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-703-2026.pdf?sfvrsn=fe8266a7_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-703-2026.pdf?sfvrsn=fe8266a7_1</guid>
-      <description>[MCX] 703 — Mock Trading</description>
-      <category>MCXCCL</category>
-      <pubDate>Fri, 11 Dec 2026 07:30:00 +0530</pubDate>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-713-2026.pdf?sfvrsn=dab3eda_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-713-2026.pdf?sfvrsn=dab3eda_1</guid>
+      <description>[MCX] 713 — Mock Trading</description>
+      <category>TECH</category>
+      <pubDate>Thu, 17 Dec 2026 07:30:00 +0530</pubDate>
     </item>
     <item>
       <title>Tender - Pre Expiry Margin Schedule for the Month of January 2027</title>
@@ -56,6 +56,30 @@
       <pubDate>Tue, 15 Dec 2026 07:30:00 +0530</pubDate>
     </item>
     <item>
+      <title>Availability Trade API and Trade File in GZ format</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-705-2026.pdf?sfvrsn=38672623_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-705-2026.pdf?sfvrsn=38672623_1</guid>
+      <description>[MCX] 705 — Availability Trade API and Trade File in GZ format</description>
+      <category>MCXCCL</category>
+      <pubDate>Fri, 11 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Common violations observed by the Exchange during the inspection of Trading Members and Authorised Persons</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-704-2026.pdf?sfvrsn=80f05a35_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-704-2026.pdf?sfvrsn=80f05a35_1</guid>
+      <description>[MCX] 704 — Common violations observed by the Exchange during the inspection of Trading Members and Authorised Persons</description>
+      <category>Membership and Compliance</category>
+      <pubDate>Fri, 11 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Mock Trading</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-703-2026.pdf?sfvrsn=fe8266a7_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-703-2026.pdf?sfvrsn=fe8266a7_1</guid>
+      <description>[MCX] 703 — Mock Trading</description>
+      <category>MCXCCL</category>
+      <pubDate>Fri, 11 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
       <title>Reminder for Submission of Cyber Security &amp; Cyber Resilience Audit Report for the period ended September 30, 2026.</title>
       <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/reminder-for-submission-of-cyber-security-cyber-resilience-audit-report-for-the-period-ended-september-30-2026.pdf?sfvrsn=b49a4bfd_1</link>
       <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/reminder-for-submission-of-cyber-security-cyber-resilience-audit-report-for-the-period-ended-september-30-2026.pdf?sfvrsn=b49a4bfd_1</guid>
@@ -80,28 +104,20 @@
       <pubDate>Wed, 16 Dec 2026 07:30:00 +0530</pubDate>
     </item>
     <item>
-      <title>Reminder for Submission of Annual Returns for the Financial Year 2025-26</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-712-2026.pdf?sfvrsn=8568f1b8_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-712-2026.pdf?sfvrsn=8568f1b8_1</guid>
-      <description>[MCX] 712 — Reminder for Submission of Annual Returns for the Financial Year 2025-26</description>
+      <title>UNSC Press Release and Sanction List</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/mcxcomp7162026.pdf?sfvrsn=6972c8d2_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/mcxcomp7162026.pdf?sfvrsn=6972c8d2_1</guid>
+      <description>[MCX] 716 — UNSC Press Release and Sanction List</description>
       <category>Membership and Compliance</category>
-      <pubDate>Thu, 17 Dec 2026 07:30:00 +0530</pubDate>
+      <pubDate>Fri, 18 Dec 2026 07:30:00 +0530</pubDate>
     </item>
     <item>
-      <title>Guidelines in pursuance of amendment to SEBI KYC (Know Your client) Registration Agency (KRA) Regulations, 2011</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular---714---2026.pdf?sfvrsn=7bc7d055_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular---714---2026.pdf?sfvrsn=7bc7d055_1</guid>
-      <description>[MCX] 714 — Guidelines in pursuance of amendment to SEBI KYC (Know Your client) Registration Agency (KRA) Regulations, 2011</description>
-      <category>T&amp;S</category>
-      <pubDate>Thu, 17 Dec 2026 07:30:00 +0530</pubDate>
-    </item>
-    <item>
-      <title>Mock Trading</title>
-      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-713-2026.pdf?sfvrsn=dab3eda_1</link>
-      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-713-2026.pdf?sfvrsn=dab3eda_1</guid>
-      <description>[MCX] 713 — Mock Trading</description>
+      <title>Increase in Number of Partitions</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-715-2026223c537d-fc2e-42b6-b89b-4be57ae01802.pdf?sfvrsn=805cdc6a_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-715-2026223c537d-fc2e-42b6-b89b-4be57ae01802.pdf?sfvrsn=805cdc6a_1</guid>
+      <description>[MCX] 715 — Increase in Number of Partitions</description>
       <category>TECH</category>
-      <pubDate>Thu, 17 Dec 2026 07:30:00 +0530</pubDate>
+      <pubDate>Fri, 18 Dec 2026 07:30:00 +0530</pubDate>
     </item>
   </channel>
 </rss>
