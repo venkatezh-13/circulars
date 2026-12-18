@@ -254,5 +254,21 @@
     "category": "Circular",
     "department": "BSE",
     "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261218-13/20261218-13.pdf"
+  },
+  {
+    "notice_no": "20261218-34",
+    "subject": "Daily Bulletin",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261218-34/20261218-34.pdf"
+  },
+  {
+    "notice_no": "20261218-33",
+    "subject": "Part Redemption of Debentures and Bonds of the Companies",
+    "segment": "General",
+    "category": "Circular",
+    "department": "BSE",
+    "pdf_url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261218-33/20261218-33.pdf"
   }
 ]
