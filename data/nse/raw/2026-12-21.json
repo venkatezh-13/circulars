@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "date": "December 21, 2026",
+    "department": "Futures & Options",
+    "subject": "Applicable MWPL, TM, FII/FPI & MF Limits",
+    "circular_ref": "NCL/CMPT/78085",
+    "link": "https://nsearchives.nseindia.in/content/circulars/CMPT78085.zip"
+  },
+  {
+    "date": "December 21, 2026",
+    "department": "Debt Segment",
+    "subject": "Suspension of trading in Non-Convertible Securities (Privately Placed)",
+    "circular_ref": "NSE/CML/78081",
+    "link": "https://nsearchives.nseindia.in/content/circulars/CML78081.pdf"
+  },
+  {
+    "date": "December 21, 2026",
+    "department": "Futures & Options",
+    "subject": "Adjustment of Futures and Options contracts in the security BOSCH LIMITED (BOSCHLTD)",
+    "circular_ref": "NCL/CMPT/78080",
+    "link": "https://nsearchives.nseindia.in/content/circulars/CMPT78080.pdf"
+  },
+  {
+    "date": "December 21, 2026",
+    "department": "NSE Clearing - Capital Market",
+    "subject": "Early Pay-in of Securities for Bosch Limited (BOSCHLTD)",
+    "circular_ref": "NCL/CMPT/78070",
+    "link": "https://nsearchives.nseindia.in/content/circulars/CMPT78070.pdf"
+  }
+]
