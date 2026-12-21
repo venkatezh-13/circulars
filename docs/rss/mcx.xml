@@ -5,7 +5,7 @@
     <link>https://venkatezh-13.github.io/circulars</link>
     <description>MCX circulars — last 7 days</description>
     <language>en-in</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:22:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:14:44 +0000</lastBuildDate>
     <atom:link href="https://venkatezh-13.github.io/circulars/rss/mcx.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Tender - Pre Expiry Margin Schedule for the Month of January 2027</title>
@@ -101,6 +101,14 @@
       <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-717-2026.pdf?sfvrsn=f9c8c7cf_1</guid>
       <description>[MCX] 717 — Due Date Rates</description>
       <category>MCXCCL</category>
+      <pubDate>Mon, 21 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Common Advertisement Code for Specified SEBI Regulated Entities</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-718-2026.pdf?sfvrsn=62d4f47b_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-718-2026.pdf?sfvrsn=62d4f47b_1</guid>
+      <description>[MCX] 718 — Common Advertisement Code for Specified SEBI Regulated Entities</description>
+      <category>Membership and Compliance</category>
       <pubDate>Mon, 21 Dec 2026 07:30:00 +0530</pubDate>
     </item>
   </channel>
