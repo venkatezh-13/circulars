@@ -75,5 +75,60 @@
     "category": "All",
     "department": "Inspection",
     "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20320.zip"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20332",
+    "date": "22-Dec-2026",
+    "date_iso": "2026-12-22",
+    "title": "List of securities under Stage II of Graded Surveillance Measure",
+    "subject": "List of securities under Stage II of Graded Surveillance Measure",
+    "category": "Capital Market",
+    "department": "Surveillance",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20332.pdf"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20331",
+    "date": "22-Dec-2026",
+    "date_iso": "2026-12-22",
+    "title": "Applicability of Enhanced Surveillance Measure (ESM)",
+    "subject": "Applicability of Enhanced Surveillance Measure (ESM)",
+    "category": "Capital Market",
+    "department": "Surveillance",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20331.zip"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20330",
+    "date": "22-Dec-2026",
+    "date_iso": "2026-12-22",
+    "title": "Applicability of Short Term Additional Surveillance Measure (ST-ASM)",
+    "subject": "Applicability of Short Term Additional Surveillance Measure (ST-ASM)",
+    "category": "Capital Market",
+    "department": "Surveillance",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20330.zip"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20329",
+    "date": "22-Dec-2026",
+    "date_iso": "2026-12-22",
+    "title": "Applicability of Additional Surveillance Measure (ASM)",
+    "subject": "Applicability of Additional Surveillance Measure (ASM)",
+    "category": "Capital Market",
+    "department": "Surveillance",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20329.zip"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20328",
+    "date": "22-Dec-2026",
+    "date_iso": "2026-12-22",
+    "title": "Trading Holidays in Currency Derivatives Segment for the calendar year 2027",
+    "subject": "Trading Holidays in Currency Derivatives Segment for the calendar year 2027",
+    "category": "Currency Derivatives",
+    "department": "Trading",
+    "link": "https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20328.pdf"
   }
 ]
