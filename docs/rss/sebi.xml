@@ -5,7 +5,7 @@
     <link>https://venkatezh-13.github.io/circulars</link>
     <description>SEBI circulars — last 7 days</description>
     <language>en-in</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:09:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:19:47 +0000</lastBuildDate>
     <atom:link href="https://venkatezh-13.github.io/circulars/rss/sebi.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments</title>
@@ -22,6 +22,14 @@
       <description>[SEBI] 6360 — Common Advertisement Code for Specified SEBI Regulated Entities</description>
       <category>Circular</category>
       <pubDate>Fri, 18 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Framework for deployment of funds by Clearing Corporations</title>
+      <link>https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html</link>
+      <guid isPermaLink="false">https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html</guid>
+      <description>[SEBI] 6454 — Framework for deployment of funds by Clearing Corporations</description>
+      <category>Circular</category>
+      <pubDate>Wed, 23 Dec 2026 07:30:00 +0530</pubDate>
     </item>
   </channel>
 </rss>
