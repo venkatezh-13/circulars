@@ -5,7 +5,7 @@
     <link>https://venkatezh-13.github.io/circulars</link>
     <description>MSEI circulars — last 7 days</description>
     <language>en-in</language>
-    <lastBuildDate>Sat, 26 Dec 2026 04:57:40 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:32:48 +0000</lastBuildDate>
     <atom:link href="https://venkatezh-13.github.io/circulars/rss/msei.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>BONUS and SPLIT: Adjustment of Futures and Options contracts in the security BOSCHLTD</title>
@@ -342,6 +342,14 @@
       <description>[MSEI] 20313 — Admission of Security under “Permitted to Trade” Category – Matangi Rubber Limited (MATANGI)</description>
       <category>Capital Market</category>
       <pubDate>Mon, 21 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Cash Settled Interest Rate Futures (IRF) on 10 years Government of India (GoI) Security</title>
+      <link>https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20354.pdf</link>
+      <guid isPermaLink="false">https://www.msei.in/SX-Content/Circulars/2026/December/Circular-20354.pdf</guid>
+      <description>[MSEI] 20354 — Cash Settled Interest Rate Futures (IRF) on 10 years Government of India (GoI) Security</description>
+      <category>Currency Derivatives</category>
+      <pubDate>Sat, 26 Dec 2026 07:30:00 +0530</pubDate>
     </item>
   </channel>
 </rss>
