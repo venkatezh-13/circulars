@@ -5,7 +5,7 @@
     <link>https://venkatezh-13.github.io/circulars</link>
     <description>MCX circulars — last 7 days</description>
     <language>en-in</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:12:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:23:23 +0000</lastBuildDate>
     <atom:link href="https://venkatezh-13.github.io/circulars/rss/mcx.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Pre-Expiry Margin Schedule for NATGASLITE January 2027 Expiry</title>
@@ -134,6 +134,22 @@
       <description>[MCX] 718 — Common Advertisement Code for Specified SEBI Regulated Entities</description>
       <category>Membership and Compliance</category>
       <pubDate>Mon, 21 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Clearing and Settlement Holidays for the year 2027</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-734-20269b22b0cc-d837-4ff5-83bb-f431224bfc5b.pdf?sfvrsn=d7a4698f_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-734-20269b22b0cc-d837-4ff5-83bb-f431224bfc5b.pdf?sfvrsn=d7a4698f_1</guid>
+      <description>[MCX] 734 — Clearing and Settlement Holidays for the year 2027</description>
+      <category>MCXCCL</category>
+      <pubDate>Mon, 28 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Upgrade of Member Network Hardware and Internetwork Operating System (IOS) Version for Continued Exchange Connectivity</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-733--2026.pdf?sfvrsn=b7d69440_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-733--2026.pdf?sfvrsn=b7d69440_1</guid>
+      <description>[MCX] 733 — Upgrade of Member Network Hardware and Internetwork Operating System (IOS) Version for Continued Exchange Connectivity</description>
+      <category>TECH</category>
+      <pubDate>Mon, 28 Dec 2026 07:30:00 +0530</pubDate>
     </item>
   </channel>
 </rss>
