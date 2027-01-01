@@ -5,7 +5,7 @@
     <link>https://venkatezh-13.github.io/circulars</link>
     <description>NSE, BSE and MCX circulars — last 7 days</description>
     <language>en-in</language>
-    <lastBuildDate>Fri, 01 Jan 2027 14:39:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:28:52 +0000</lastBuildDate>
     <atom:link href="https://venkatezh-13.github.io/circulars/rss/all.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Listing of further issues of securities</title>
@@ -2652,6 +2652,46 @@ LIMITED from Open Market through Stock Exchanges</description>
       <pubDate>Fri, 01 Jan 2027 07:30:00 +0530</pubDate>
     </item>
     <item>
+      <title>Daily Bulletin</title>
+      <link>https://www.bseindia.com/downloads/UploadDocs/Notices/20270101-46/20270101-46.pdf</link>
+      <guid isPermaLink="false">https://www.bseindia.com/downloads/UploadDocs/Notices/20270101-46/20270101-46.pdf</guid>
+      <description>[BSE] 20270101-46 — Daily Bulletin</description>
+      <category>General / Circular</category>
+      <pubDate>Fri, 01 Jan 2027 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>No Dealings in Partly Paid Equity Shares of Vertex Securities Ltd. (Scrip Code- 890234)</title>
+      <link>https://www.bseindia.com/downloads/UploadDocs/Notices/20270101-45/20270101-45.pdf</link>
+      <guid isPermaLink="false">https://www.bseindia.com/downloads/UploadDocs/Notices/20270101-45/20270101-45.pdf</guid>
+      <description>[BSE] 20270101-45 — No Dealings in Partly Paid Equity Shares of Vertex Securities Ltd. (Scrip Code- 890234)</description>
+      <category>General / Circular</category>
+      <pubDate>Fri, 01 Jan 2027 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Suspension of Trading in Commercial Paper</title>
+      <link>https://www.bseindia.com/downloads/UploadDocs/Notices/20270101-44/20270101-44.pdf</link>
+      <guid isPermaLink="false">https://www.bseindia.com/downloads/UploadDocs/Notices/20270101-44/20270101-44.pdf</guid>
+      <description>[BSE] 20270101-44 — Suspension of Trading in Commercial Paper</description>
+      <category>General / Circular</category>
+      <pubDate>Fri, 01 Jan 2027 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Change in Name - Photon Capital Advisors Ltd</title>
+      <link>https://www.bseindia.com/downloads/UploadDocs/Notices/20270101-43/20270101-43.pdf</link>
+      <guid isPermaLink="false">https://www.bseindia.com/downloads/UploadDocs/Notices/20270101-43/20270101-43.pdf</guid>
+      <description>[BSE] 20270101-43 — Change in Name - Photon Capital Advisors Ltd</description>
+      <category>General / Circular</category>
+      <pubDate>Fri, 01 Jan 2027 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Change in Name - Jupiter Infomedia Ltd</title>
+      <link>https://www.bseindia.com/downloads/UploadDocs/Notices/20270101-42/20270101-42.pdf</link>
+      <guid isPermaLink="false">https://www.bseindia.com/downloads/UploadDocs/Notices/20270101-42/20270101-42.pdf</guid>
+      <description>[BSE] 20270101-42 — Change in Name - Jupiter Infomedia Ltd</description>
+      <category>General / Circular</category>
+      <pubDate>Fri, 01 Jan 2027 07:30:00 +0530</pubDate>
+    </item>
+    <item>
       <title>Advertisement Code for Online Bond Platform Providers (OBPPs)</title>
       <link>https://www.bseindia.com/downloads/UploadDocs/Notices/20261230-9/20261230-9.pdf</link>
       <guid isPermaLink="false">https://www.bseindia.com/downloads/UploadDocs/Notices/20261230-9/20261230-9.pdf</guid>
@@ -3088,6 +3128,14 @@ LIMITED from Open Market through Stock Exchanges</description>
       <description>[MCX] 740 — Revised List of Approved Securities, Approved Commodities and Approved Banks</description>
       <category>MCXCCL</category>
       <pubDate>Tue, 29 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Modification in Number of Strikes of Natural Gas Options on Futures (1,250 MMBtu) and Natural Gas Mini Options on Futures (250 MMBtu) Contracts</title>
+      <link>https://www.mcxindia.com/docs/default-source/circulars/english/2027/january/circular-001-2027.pdf?sfvrsn=10136eb1_1</link>
+      <guid isPermaLink="false">https://www.mcxindia.com/docs/default-source/circulars/english/2027/january/circular-001-2027.pdf?sfvrsn=10136eb1_1</guid>
+      <description>[MCX] 001 — Modification in Number of Strikes of Natural Gas Options on Futures (1,250 MMBtu) and Natural Gas Mini Options on Futures (250 MMBtu) Contracts</description>
+      <category>T&amp;S</category>
+      <pubDate>Fri, 01 Jan 2027 07:30:00 +0530</pubDate>
     </item>
     <item>
       <title>Mock Trading</title>
