@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "exchange": "MSEI",
+    "circular_no": "20396",
+    "date": "01-Jan-2027",
+    "date_iso": "2027-01-01",
+    "title": "Mock Trading in Currency Derivatives Segment, Version 25.1.2.0 (New version release) on Saturday, January 02, 2027",
+    "subject": "Mock Trading in Currency Derivatives Segment, Version 25.1.2.0 (New version release) on Saturday, January 02, 2027",
+    "category": "Currency Derivatives",
+    "department": "Trading",
+    "link": "https://www.msei.in/SX-Content/Circulars/2027/January/Circular-20396.pdf"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20395",
+    "date": "01-Jan-2027",
+    "date_iso": "2027-01-01",
+    "title": "Admission of Securities under “Permitted to Trade” Category – Oswal Cables Limited (OSWALCABLE), Shriram Food Industry Limited (SFIL) & Transline Technologies Limited (TRANSLINE)",
+    "subject": "Admission of Securities under “Permitted to Trade” Category – Oswal Cables Limited (OSWALCABLE), Shriram Food Industry Limited (SFIL) & Transline Technologies Limited (TRANSLINE)",
+    "category": "Capital Market",
+    "department": "Listing",
+    "link": "https://www.msei.in/SX-Content/Circulars/2027/January/Circular-20395.pdf"
+  },
+  {
+    "exchange": "MSEI",
+    "circular_no": "20394",
+    "date": "01-Jan-2027",
+    "date_iso": "2027-01-01",
+    "title": "SEBI Direction pursuant to SEBI Order in the matter of certain entities using sham identities to transact in the securities market",
+    "subject": "SEBI Direction pursuant to SEBI Order in the matter of certain entities using sham identities to transact in the securities market",
+    "category": "All",
+    "department": "Investigation",
+    "link": "https://www.msei.in/SX-Content/Circulars/2027/January/Circular-20394.pdf"
+  }
+]

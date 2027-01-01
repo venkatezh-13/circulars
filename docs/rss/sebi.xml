@@ -5,7 +5,7 @@
     <link>https://venkatezh-13.github.io/circulars</link>
     <description>SEBI circulars — last 7 days</description>
     <language>en-in</language>
-    <lastBuildDate>Fri, 01 Jan 2027 08:30:16 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:39:34 +0000</lastBuildDate>
     <atom:link href="https://venkatezh-13.github.io/circulars/rss/sebi.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Advertisement Code for Online Bond Platform Providers (OBPPs)</title>
@@ -14,6 +14,14 @@
       <description>[SEBI] 6527 — Advertisement Code for Online Bond Platform Providers (OBPPs)</description>
       <category>Circular</category>
       <pubDate>Tue, 29 Dec 2026 07:30:00 +0530</pubDate>
+    </item>
+    <item>
+      <title>Removal of Additional Disclosure Framework</title>
+      <link>https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html</link>
+      <guid isPermaLink="false">https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html</guid>
+      <description>[SEBI] 6609 — Removal of Additional Disclosure Framework</description>
+      <category>Circular</category>
+      <pubDate>Fri, 01 Jan 2027 07:30:00 +0530</pubDate>
     </item>
   </channel>
 </rss>
