@@ -1,1 +1,51 @@
-[]
+[
+  {
+    "date": "January 01, 2027",
+    "department": "Securities Lending & Borrowing Scheme",
+    "subject": "Mock trading on Saturday, January 02, 2027 - No new version release",
+    "circular_ref": "NSE/SLBS/78332",
+    "link": "https://nsearchives.nseindia.in/content/circulars/SLBS78332.pdf"
+  },
+  {
+    "date": "January 01, 2027",
+    "department": "Futures & Options",
+    "subject": "Mock trading on Saturday, January 02, 2027 - No new version release",
+    "circular_ref": "NSE/FAOP/78331",
+    "link": "https://nsearchives.nseindia.in/content/circulars/FAOP78331.pdf"
+  },
+  {
+    "date": "January 01, 2027",
+    "department": "Electronic Gold Receipt",
+    "subject": "Mock trading on Saturday, January 02, 2027 - No new version release",
+    "circular_ref": "NSE/EGR/78330",
+    "link": "https://nsearchives.nseindia.in/content/circulars/EGR78330.pdf"
+  },
+  {
+    "date": "January 01, 2027",
+    "department": "Commodity Derivatives",
+    "subject": "Mock session on Saturday, January 02, 2027 - No new version release",
+    "circular_ref": "NSE/COM/78329",
+    "link": "https://nsearchives.nseindia.in/content/circulars/COM78329.pdf"
+  },
+  {
+    "date": "January 01, 2027",
+    "department": "Inspection & Compliance",
+    "subject": "Total Surrender of Membership_R B K Share Broking Limited",
+    "circular_ref": "NSE/COMP/78328",
+    "link": "https://nsearchives.nseindia.in/content/circulars/COMP78328.pdf"
+  },
+  {
+    "date": "January 01, 2027",
+    "department": "Currency Derivatives",
+    "subject": "Mock trading on Saturday, January 02, 2027 - No new version release",
+    "circular_ref": "NSE/CD/78327",
+    "link": "https://nsearchives.nseindia.in/content/circulars/CD78327.pdf"
+  },
+  {
+    "date": "January 01, 2027",
+    "department": "Emerge",
+    "subject": "Mock trading on Saturday, January 02, 2027 - No new version release",
+    "circular_ref": "NSE/CMTR/78325",
+    "link": "https://nsearchives.nseindia.in/content/circulars/CMTR78325.pdf"
+  }
+]
